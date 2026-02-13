@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link
+        rel="shortcut icon"
+        href="https://img.icons8.com/fluent/48/000000/like.png"
+        type="image/png"
+        />
+        <title>A Letter sealed with love</title>
+        <link rel="stylesheet" href="letter_style.css">
+        <head>
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital@0;1&display=swap" rel="stylesheet">
+        </head>
+  <body onload="myFunction() ">
+   <script>
+      function play() {
+        var audio = document.getElementById("audio");
+        audio.play();
+      }
+      function revealLetter() {
+        document.getElementById("letter").style.display = "block";
+      }
+    </script>
+    <embed src="music kyle raphael.mp3" loop="true" width="0" height="0">
+    </body>
+<div class='container'>
+  <div class='envelope-wrapper'>
+    <div class='envelope'>
+      <div class='letter'>
+        <div class='text'>
+          <strong> 
+            To my safe haven,
+          </strong>
+          <p>
+            Whenever this song plays, it feels like my heart is speaking in a language only you understand.<br>
+            <br>Out of all the people in this world, you are the one I feel peaceful with. Not the kind of feeling that is loud and temporary, but the kind that stays — soft, constant, and sure. The kind of love that doesn’t fade when things get hard, doesn’t disappear when days are quiet, and doesn’t change even when time keeps moving.<br>
+            <br>If life gives us libu-libong buwan, I don’t want a single one without you in it. Because you are not just part of my present — you are someone I see in my tomorrows, in my plans, in the simple dreams I keep to myself. When I think about where I want to be, who I want beside me, my heart doesn’t hesitate. It chooses you.,br>
+            <br>You are my comfort after long days, my calm in the middle of overthinking, my happiness in the smallest moments. With you, love feels safe. It feels like I don’t have to pretend, don’t have to be afraid, don’t have to question where I stand.<br>
+            <br>Even if the world changes, even if seasons come and go, even if time stretches far beyond what we can imagine — my heart already knows where it belongs. It belongs with you.<br>
+            <br>You are not just someone I love. You are the one my heart will always come home to. 🌙💛
+        </div>
+      </div>
+    </div>
+    <div class='heart'></div>
+  </div>
+</div>
+<script>
+  const envelope = document.querySelector('.envelope-wrapper');
+  envelope.addEventListener('click', () => {
+    envelope.classList.toggle('flap');
+  });
+</script>
+<script src="letter_script.js"></script>
