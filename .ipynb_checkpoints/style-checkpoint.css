@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #F9DAD0;
+    font-family: 'Cherry Bomb One', system-ui;
+    flex-direction: column;
+}
+
+.cherry-bomb-one-regular {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #A40606;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.yes {
+    font-size: 1.5em;
+    padding: 10px 20px;
+    margin-right: 10px;
+    background-color: #006ca5;
+    color: #f7f8ff;
+    border: 2px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.no {
+    font-size: 1.5em;
+    padding: 10px 20px;
+    background-color: #950606;
+    color: #f7f8ff;
+    border: 2px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.gif_container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 30px;
+}
